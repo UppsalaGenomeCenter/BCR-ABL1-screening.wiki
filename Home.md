@@ -1,9 +1,12 @@
 ### Workflow for PacBio BCR-ABL1 mutation screening
 
-#### Step 1. Run 'reads of insert' plugin in SMRT portal
-Log on to the SMRT portal. Click on 'Create New' and select the SMRT cell containing the data for the patient to be analyzed. Select 'RS.ReadsOfInsert' under the 'Protocols', assign a job name for the analysis (pb_XXX_X_ccs_reads) and click on the 'Start' button. 
+#### Step 1. Register samples in the BCR-ABL1 reporting system
+As soon as new samples have been delivered, go to http://pele.farmbio.uu.se/cml/ and log in using user/password. Click on 'Admin' link, then 'Register Samples'. For each sample write the run ID and original sample ID in the text box (separated by white space). The date column can be left empty and the sample will then automatically be assigned todays date. Click on the box 'check'. If no problems occurred in the naming of samples click 'save' on the next page.
 
-#### Step 2. Store result files on a local computer
+#### Step 2. Run 'reads of insert' plugin in SMRT portal
+When the PacBio run is complete, log on to the SMRT portal using your personal user ID. Click on 'Create New' and select the SMRT cell containing the data for the patient to be analyzed. Select 'RS.ReadsOfInsert' under the 'Protocols', assign a job name for the analysis (for example pb_XXX_X_ccs_reads) and click on the 'Start' button. 
+
+#### Step 3. Store result files on a local computer
 Create a new directory named 'pb_XXX_X' using the following commands:
 
 [TODO: add cd and mkdir commands here!]
@@ -12,11 +15,11 @@ When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF fi
 
 [TODO: add ls -l command here!]
 
-#### Step 3. Run the BCR-ABL1 mutation screening analysis
+#### Step 4. Run the BCR-ABL1 mutation screening analysis
 [TODO: add R commands here!]
 
-#### Step 4. Perform QC on the run and analysis
+#### Step 5. Perform QC on the run and analysis
 [TODO: add some criteria here]
 
-#### Step 5. Upload result files into web based system
+#### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
