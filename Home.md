@@ -16,8 +16,8 @@ $ mkdir runID_XXX_X
 
 When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF files to the newly created directory. The FASTA and FASTQ files should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
 ```
-$ mv runID_XXX_X_reads_of_insert.fasta.txt runID_XXX_X_reads_of_insert.fasta ## Renaming of FASTA file
-$ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq ## Renaming of FASTQ file
+$ mv runID_XXX_X_reads_of_insert.fasta.txt runID_XXX_X_reads_of_insert.fasta 
+$ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq 
 ```
 
 Running the command 'ls -l' in the directory should give output that look similar to this:
