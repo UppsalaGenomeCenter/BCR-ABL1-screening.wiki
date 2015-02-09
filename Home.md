@@ -4,17 +4,17 @@
 As soon as new samples have been delivered, go to http://pele.farmbio.uu.se/cml/ and log in using your password. Click on 'Admin' link, then 'Register Samples'. For each sample write the run ID and original sample ID in the text box (separated by white space). The date column can be left empty and the sample will then automatically be assigned todays date. Click on the box 'check'. If no problems occurred in the naming of samples click 'save' on the next page.
 
 #### Step 2. Run 'reads of insert' plugin in SMRT portal
-When the PacBio run is complete, log on to the SMRT portal using your personal user ID. Click on 'Create New' and select the SMRT cell containing the data for the patient to be analyzed. Select 'RS.ReadsOfInsert' under the 'Protocols', assign a job name for the analysis (for example 'run_id_XXX_X'_ccs_reads) and click on the 'Start' button. 
+When the PacBio run is complete, log on to the SMRT portal using your personal user ID. Click on 'Create New' and select the SMRT cell containing the data for the patient to be analyzed. Select 'RS.ReadsOfInsert' under the 'Protocols', assign a job name for the analysis (for example 'runID_XXX_X_ccs_reads') and click on the 'Start' button. 
 
 #### Step 3. Store result files on a local computer
 Create a new directory named 'run_id_XXX_X' using the following commands:
 
 ```
-$ cd bcr_abl1_screening/pacdata
-$ mkdir 'run_id_XXX_X'
+$ cd ~/Desktop/bcr_abl1_screening/pacdata
+$ mkdir runID_XXX_X
 ```
 
-When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF files to the newly created directory. The files should be renamed to: 'pb_XXX_X_reads_of_insert.fasta', 'pb_XXX_X_reads_of_insert.fastq' and 'pb_XXX_X.pdf'. Running the command 'ls -l' in the directory should give output that look similar to this:
+When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF files to the newly created directory. The files should be renamed to: 'runID_XXX_X_reads_of_insert.fasta', 'runID_XXX_X_reads_of_insert.fastq' and 'runID_XXX_X.pdf'. Running the command 'ls -l' in the directory should give output that look similar to this:
 
 [TODO: add ls -l command here!]
 
