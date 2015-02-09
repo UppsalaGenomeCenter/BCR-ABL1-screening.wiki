@@ -9,8 +9,10 @@ When the PacBio run is complete, log on to the SMRT portal using your personal u
 #### Step 3. Store result files on a local computer
 Create a new directory named 'run_id_XXX_X' using the following commands:
 
-$ cd bcr_abl1_screening/pacdata 
-[TODO: add cd and mkdir commands here!]
+```
+$ cd bcr_abl1_screening/pacdata
+$ mkdir 'run_id_XXX_X'
+```
 
 When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF files to the newly created directory. The files should be renamed to: 'pb_XXX_X_reads_of_insert.fasta', 'pb_XXX_X_reads_of_insert.fastq' and 'pb_XXX_X.pdf'. Running the command 'ls -l' in the directory should give output that look similar to this:
 
