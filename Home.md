@@ -31,7 +31,11 @@ $ R
 ```
 
 #### Step 5. Perform QC on the run and analysis
-[TODO: add some criteria here]
-
+In R, run the program screening.R
+``` 
+> source("screening.R")
+> R
+> screenAllMutations()
+```
 #### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
