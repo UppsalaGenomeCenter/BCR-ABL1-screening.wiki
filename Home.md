@@ -24,7 +24,11 @@ Running the command 'ls -l' in the directory should give output that look simila
 [TODO: add ls -s command here!]
 
 #### Step 4. Run the BCR-ABL1 mutation screening analysis
-[TODO: add R commands here!]
+Go to the directory 'pb_clinical' and start R.
+``` 
+$ cd ~/Desktop/pb_clinical
+$ R 
+```
 
 #### Step 5. Perform QC on the run and analysis
 [TODO: add some criteria here]
