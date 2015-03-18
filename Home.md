@@ -10,13 +10,12 @@ When the PacBio run is complete, log on to the SMRT portal using your personal u
 Create a new directory named 'run_id_XXX_X' using the following commands:
 
 ```
-$ cd ~/Desktop/bcr_abl1_screening/pacdata
+$ cd ~/Desktop/pb_clinical/pacdata
 $ mkdir runID_XXX_X
 ```
 
-When the 'RS.ReadsOfInsert' plugin is done, download the FASTA, FASTQ and PDF files to the newly created directory. The FASTA and FASTQ files should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
-```
-$ mv runID_XXX_X_reads_of_insert.fasta.txt runID_XXX_X_reads_of_insert.fasta 
+When the 'RS.ReadsOfInsert' plugin is done, download the FASTQ and PDF files to the newly created directory. The FASTQ file should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
+``` 
 $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq 
 ```
 
