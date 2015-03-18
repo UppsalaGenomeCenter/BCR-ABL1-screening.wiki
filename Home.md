@@ -35,7 +35,7 @@ In R, run the program screening.R
 ``` 
 > source("screening.R")
 > R
-> screenAllMutations()
+> screenMutations("run_id_XXX_X")
 ```
 #### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
