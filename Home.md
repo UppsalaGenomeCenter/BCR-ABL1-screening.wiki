@@ -39,3 +39,5 @@ In R, run the program screening.R
 ```
 #### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
+
+#### Step 7. Send a mail to inform that mutation results are ready! 
