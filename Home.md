@@ -21,7 +21,16 @@ $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq
 
 Running the command 'ls -l' in the directory should give output that look similar to this:
 
-[TODO: add ls -s command here!]
+```
+igp-47-96:pbc_mj_001_1 ugc$ ls -l
+total 130856
+-rw-r--r--@ 1 ugc  staff    241497 Mar 18 15:38 pbc_mj_001_1.pdf
+-rw-rw----  1 ugc  staff      5062 Mar 24 11:41 pbc_mj_001_1_mutations_final.txt
+-rw-rw----  1 ugc  staff      4782 Mar 24 11:41 pbc_mj_001_1_mutations_raw.txt
+-rw-rw----  1 ugc  staff  38436537 Mar 19 16:09 pbc_mj_001_1_reads_of_insert.fasta
+-rw-r--r--@ 1 ugc  staff  25562696 Mar 18 15:29 pbc_mj_001_1_reads_of_insert.fastq.gz
+-rw-rw----  1 ugc  staff   2736583 Mar 19 16:09 pbc_mj_001_1_reads_of_insert_filtered.fasta
+```
 
 #### Step 4. Run the BCR-ABL1 mutation screening analysis
 Go to the directory 'pb_clinical' and start R.
