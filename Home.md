@@ -59,7 +59,7 @@ Unless any files with prefix 'QC_FAILED_' are found in the directory, most of th
 Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz) and the report file (.pdf). Then click the submit button. The results should be imported into the system!
 
 #### Step 7. Send a mail to inform that mutation results are ready! 
-Inform everyone in the group that results for new samples are reads. Send a mail using the template below:
+Inform everyone in the group that new results are ready. Send a mail using the template below:
 ```
 Subject: 
 [CML PacBio] BCR-ABL1 mutation analysis of samples for week XX, 2015
