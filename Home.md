@@ -66,7 +66,7 @@ Subject:
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/): 
+New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/)
 run_id_1 sample_id_1
 run_id_2 sample_id_2
 ...
