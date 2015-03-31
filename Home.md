@@ -19,7 +19,7 @@ When the 'RS.ReadsOfInsert' plugin is done, download the FASTQ and PDF files to 
 $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq 
 ```
 
-Running the command 'ls -l' in the directory should give output that look similar to this:
+Running the command 'ls -l' in the directory should give output that look as below (in this example runID_XXX_X is pbc_mj_001_1):
 
 ```
 igp-47-96:pbc_tmp ugc$ ll
