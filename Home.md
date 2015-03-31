@@ -56,6 +56,13 @@ total 130856
 Unless any files with prefix 'QC_FAILED_' are found in the directory, most of the mutations were screened high coverage and it is possible to proceed to Step 6. If a 'QC_FAILED_' file exists a more thorough troubleshooting is required.
 
 #### Step 6. Upload result files into web based system
-[TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
+Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz) and the report file (.pdf). Then click the submit button. The results should be imported into the system!
 
 #### Step 7. Send a mail to inform that mutation results are ready! 
+Inform everyone in the group that results for new samples are reads. Send a mail using the template below:
+
+Subject:
+```
+[BCR-ABL1 PacBio] Analysis of samples for week XX ready
+```
+
