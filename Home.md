@@ -22,7 +22,7 @@ $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq
 Running the command 'ls -l' in the directory should give output that look as below (in this example runID_XXX_X is pbc_mj_001_1):
 
 ```
-igp-47-96:pbc_tmp ugc$ ll
+igp-47-96:pbc_tmp ugc$ ls -l
 total 50400
 -rw-r-----@ 1 ugc  staff   236K Mar 31 16:28 pbc_mj_001_1.pdf
 -rw-r-----@ 1 ugc  staff    24M Mar 31 16:28 pbc_mj_001_1_reads_of_insert.fastq.gz
@@ -41,6 +41,17 @@ In R, run the program screening.R
 > source("screening.R")
 > R
 > screenMutations("run_id_XXX_X")
+```
+This will create new files in the run directory. Running the same ls -l command as in the example above now gives:
+```
+gp-47-96:pbc_mj_001_1 ugc$ ls -l
+total 130856
+-rw-r--r--@ 1 ugc  staff    241497 Mar 18 15:38 pbc_mj_001_1.pdf
+-rw-rw----  1 ugc  staff      5062 Mar 24 11:41 pbc_mj_001_1_mutations_final.txt
+-rw-rw----  1 ugc  staff      4782 Mar 24 11:41 pbc_mj_001_1_mutations_raw.txt
+-rw-rw----  1 ugc  staff  38436537 Mar 19 16:09 pbc_mj_001_1_reads_of_insert.fasta
+-rw-r--r--@ 1 ugc  staff  25562696 Mar 18 15:29 pbc_mj_001_1_reads_of_insert.fastq.gz
+-rw-rw----  1 ugc  staff   2736583 Mar 19 16:09 pbc_mj_001_1_reads_of_insert_filtered.fasta
 ```
 #### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
