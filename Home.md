@@ -53,6 +53,8 @@ total 130856
 -rw-r--r--@ 1 ugc  staff  25562696 Mar 18 15:29 pbc_mj_001_1_reads_of_insert.fastq.gz
 -rw-rw----  1 ugc  staff   2736583 Mar 19 16:09 pbc_mj_001_1_reads_of_insert_filtered.fasta
 ```
+Unless any files with prefix 'QC_FAILED_' are found in the directory, most of the mutations were screened high coverage and it is possible to proceed to Step 6. If a 'QC_FAILED_' file exists a more thorough troubleshooting is required.
+
 #### Step 6. Upload result files into web based system
 [TODO: manually upload the fastq and mutation file in a web form. At the same time enter information about the run]
 
