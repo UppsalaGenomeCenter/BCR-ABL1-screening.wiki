@@ -62,7 +62,7 @@ Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the result
 Inform everyone in the group that new results are ready. Send a mail using the template below:
 ```
 Subject: 
-[CML PacBio] BCR-ABL1 mutation analysis of samples for week XX, 2015
+[CML PacBio] BCR-ABL1 mutation analysis of samples - week XX 2015
 ```
 ```
 Message: 
