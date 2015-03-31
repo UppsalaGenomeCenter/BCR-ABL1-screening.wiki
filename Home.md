@@ -60,10 +60,10 @@ Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the result
 
 #### Step 7. Send a mail to inform that mutation results are ready! 
 Inform everyone in the group that results for new samples are reads. Send a mail using the template below:
-
+Subject:
 ```
 Subject: 
-[CML PacBio] BCR-ABL1 mutation analysis of samples for week XX ready
+[CML PacBio] BCR-ABL1 mutation analysis of samples for week XX, 2015
 
 Message: 
 New BCR-ABL1 mutation results have been uploaded into the BCR-ABL1 server system:
