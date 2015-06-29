@@ -39,7 +39,6 @@ $ R
 In R, run the program screening.R
 ``` 
 > source("screening.R")
-> R
 > screenMutations("run_id_XXX_X")
 ```
 This will create new files in the run directory. Running the same ls -l command as in the example above now gives:
@@ -58,7 +57,10 @@ Unless any files with prefix 'QC_FAILED_' are found in the directory, most of th
 #### Step 6. Upload result files into web based system
 Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz) and the report file (.pdf). Then click the submit button. The results should be imported into the system!
 
-#### Step 7. Send a mail to inform that mutation results are ready! 
+#### Step 7. Analyze results from minor variant calling plugin
+In SMRT portal, run the RS_Minor_Variant plugin to screen for any additional mutations not included in the BCR-ABL1 mutation list. Select 'bcr_13_abl1' as reference. It is a good idea to start this analysis at the same time as 'reads of insert' (step 2) to save some time. When analysis is ready, download the variant result file (either CSV or VCF) to a local computer and look at the results. If the file contains more variants of frequency at least 5% than what was reported in the web system, these mutations should be analyzed in more detail (ask Adam to help out with this). Otherwise continue to step 8.  
+
+#### Step 8. Send a mail to inform that mutation results are ready! 
 Inform everyone in the group that new results are ready. Send a mail using the template below:
 ```
 Subject: 
@@ -66,7 +68,7 @@ Subject:
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/)
+New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Mutations at a frequency of at least 1% have been screened in the samples below. The minor variant calling analysis plugin has been run on all samples.  
 run_id_1 sample_id_1
 run_id_2 sample_id_2
 ...
