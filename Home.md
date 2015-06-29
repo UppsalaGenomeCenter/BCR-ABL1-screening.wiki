@@ -68,7 +68,9 @@ Subject:
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Mutations at a frequency of at least 1% have been screened in the samples below. The minor variant calling analysis plugin has been run on all samples.  
+New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). 
+Known mutations of at least 1% frequency have been screened in the samples below. 
+The minor variant calling analysis plugin has been run on all samples.  
 run_id_1 sample_id_1
 run_id_2 sample_id_2
 ...
