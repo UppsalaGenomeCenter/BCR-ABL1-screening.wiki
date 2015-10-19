@@ -1,6 +1,6 @@
 ### Workflow for PacBio BCR-ABL1 mutation screening
 
-#### Step 1. Register samples in text file and the BCR-ABL1 reporting system
+#### Step 1. Register samples in text file and in the web system
 As soon as new samples have been delivered, update the sample information in the file 'bcr-abl1_sample_list_with_primers.txt'. Go to the clamp directory and open the file in your favorite text editor:
 ```
 $ cd ~/Desktop/clamp
