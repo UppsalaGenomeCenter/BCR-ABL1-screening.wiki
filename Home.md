@@ -30,7 +30,7 @@ $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq
 Running the command 'ls -l' in the directory should give output that look as below (in this example runID_XXX_X is cba_001_1):
 
 ```
-igp-47-96:pbc_tmp ugc$ ls -l
+igp-47-96:cba_001_1 ugc$ ls -l
 total 50400
 -rw-r-----@ 1 ugc  staff   236K Mar 31 16:28 cba_001_1.pdf
 -rw-r-----@ 1 ugc  staff    24M Mar 31 16:28 cba_001_1_reads_of_insert.fastq.gz
@@ -51,7 +51,7 @@ In R, run the program clamp.R
 ```
 This will process all new samples in the 'bcr-abl1_sample_list_with_primers.txt' file. For each sample a number of files will be created in the run directory. Running the same ls -l command as in the example above now gives:
 ```
-gp-47-96:pbc_mj_001_1 ugc$ ls -l
+gp-47-96:cba_001_1 ugc$ ls -l
 total 130856
 -rw-r--r--@ 1 ugc  staff    241497 Mar 18 15:38 cba_001_1.pdf
 -rw-rw----  1 ugc  staff      5062 Mar 24 11:41 cba_001_1_mutations_final.txt
