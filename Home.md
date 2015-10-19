@@ -1,8 +1,7 @@
 ### Workflow for PacBio BCR-ABL1 mutation screening
 
-#### Step 1. Register samples in sample file and the BCR-ABL1 reporting system
-As soon as new samples have been delivered, update the sample information in the file 'bcr-abl1_sample_list_with_primers.txt'. Go to the clamp directory and open the file in a text editor:
-
+#### Step 1. Register samples in text file and the BCR-ABL1 reporting system
+As soon as new samples have been delivered, update the sample information in the file 'bcr-abl1_sample_list_with_primers.txt'. Go to the clamp directory and open the file in your favorite text editor:
 ```
 $ cd ~/Desktop/clamp
 $ emacs bcr-abl1_sample_list_with_primers.txt &
@@ -49,7 +48,7 @@ In R, run the program clamp.R
 > source("clamp.R")
 > screenMutationsBatch()
 ```
-This will process all new samples in the 'bcr-abl1_sample_list_with_primers.txt' file. For each sample a number of files will be created in the run directory. Running the same ls -l command as in the example above now gives:
+This will process all new samples in the 'bcr-abl1_sample_list_with_primers.txt' file. A number of files will be created in the run directory for each sample. Running the same ls -l command as in the example above now gives:
 ```
 gp-47-96:cba_001_1 ugc$ ls -l
 total 130856
