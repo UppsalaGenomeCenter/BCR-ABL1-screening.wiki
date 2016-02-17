@@ -76,8 +76,8 @@ Subject:
 ```
 Message: 
 New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). 
-Known mutations of at least 1% frequency have been screened in the samples below. 
-The minor variant calling analysis plugin has been run on all samples.  
+Known mutations of at least 0.5% frequency have been screened in the samples below. At least 500X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 500 are classed as unresolved. The minor variant calling analysis plugin has been run on all samples to detect any new previously unknown mutations with frequency of at least 5%.
+*** samples ***
 run_id_1 sample_id_1
 run_id_2 sample_id_2
 ...
