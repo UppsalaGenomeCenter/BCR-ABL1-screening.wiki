@@ -71,16 +71,11 @@ Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the result
 Inform everyone in the group that new results are ready. Send a mail using the template below:
 ```
 Subject: 
-[CML PacBio] BCR-ABL1 mutation analysis of samples - week XX 2015
+[CML PacBio] BCR-ABL1 mutation analysis of samples - week XX 2016
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). 
-Known mutations of at least 0.5% frequency have been screened in the samples below. 
-At least 500X coverage is required at a mutational position in order to class it as positive or negative. 
-Mutation sites with coverage lower than 500 are classed as unresolved. 
-The minor variant calling analysis plugin has been run on all samples, 
-to detect any new previously unknown mutations with frequency of at least 5%.
+New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Known mutations of at least 0.5% frequency have been screened in the samples below. At least 500X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 500 are classed as unresolved. The minor variant calling analysis plugin has been run on all samples to detect any new previously unknown mutations with frequency of at least 5%.
 *** samples ***
 run_id_1 sample_id_1
 run_id_2 sample_id_2
