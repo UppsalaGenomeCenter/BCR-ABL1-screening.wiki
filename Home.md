@@ -21,18 +21,17 @@ $ cd ~/Desktop/clamp/pacdata/bcr-abl1
 $ mkdir runID_XXX_X
 ```
 
-When the 'RS.ReadsOfInsert' plugin is done, download the FASTQ and PDF files to the newly created directory. The FASTQ file should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
+When the 'RS.ReadsOfInsert' plugin is done, download the FASTQ file to the newly created directory. The FASTQ file should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
 ``` 
 $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq 
 ```
 
-Running the command 'ls -l' in the directory should give output that look as below (in this example runID_XXX_X is cba_001_1):
+Running the command 'ls -l' in the directory should give output that look as below (in this example runID_XXX_X is cba_002_1):
 
 ```
 igp-47-96:cba_001_1 ugc$ ls -l
 total 50400
--rw-r-----@ 1 ugc  staff   236K Mar 31 16:28 cba_001_1.pdf
--rw-r-----@ 1 ugc  staff    24M Mar 31 16:28 cba_001_1_reads_of_insert.fastq.gz
+-rw-r-----@ 1 ugc  staff    24M Mar 31 16:28 cba_002_1_reads_of_insert.fastq
 ```
 
 #### Step 4. Run the BCR-ABL1 mutation screening analysis
@@ -43,31 +42,42 @@ $ R
 ```
 
 #### Step 5. Perform QC on the run and analysis
-In R, run the program clamp.R
+In R, run the program 'clamp_bcr-abl1.R'
 ``` 
-> source("clamp.R")
-> screenMutationsBatch()
+> source("clamp_bcr-abl1.R")
+> screenMutationsCML()
 ```
 This will process all new samples in the 'bcr-abl1_sample_list_with_primers.txt' file. A number of files will be created in the run directory for each sample. Running the same ls -l command as in the example above now gives:
 ```
-gp-47-96:cba_001_1 ugc$ ls -l
-total 130856
--rw-r--r--@ 1 ugc  staff    241497 Mar 18 15:38 cba_001_1.pdf
--rw-rw----  1 ugc  staff      5062 Mar 24 11:41 cba_001_1_mutations_final.txt
--rw-rw----  1 ugc  staff      4782 Mar 24 11:41 cba_001_1_mutations_raw.txt
--rw-rw----  1 ugc  staff  38436537 Mar 19 16:09 cba_001_1_reads_of_insert.fasta
--rw-r--r--@ 1 ugc  staff  25562696 Mar 18 15:29 cba_001_1_reads_of_insert.fastq.gz
--rw-rw----  1 ugc  staff   2736583 Mar 19 16:09 cba_001_1_reads_of_insert_filtered.fasta
+igp-47-94:cba_002_1 adame789$ ll
+total 313072
+-rw-rw----  1 adame789  staff   1.7K Oct 25 13:36 cba_002_1_analysis_log.txt
+-rw-rw----  1 adame789  staff   119K Oct 25 13:36 cba_002_1_bcr-13-abl1_snpcalls_refassign.txt
+-rw-rw----  1 adame789  staff    13K Oct 25 13:36 cba_002_1_bcr-14-abl1_QC.pdf
+-rw-rw----  1 adame789  staff   4.5K Oct 25 13:36 cba_002_1_bcr-14-abl1_clonal_distribution.pdf
+-rw-rw----  1 adame789  staff   407B Oct 25 13:36 cba_002_1_bcr-14-abl1_clonal_distribution.txt
+-rw-rw----  1 adame789  staff   788B Oct 25 13:36 cba_002_1_bcr-14-abl1_denovo_snps.txt
+-rw-rw----  1 adame789  staff   126B Oct 25 13:36 cba_002_1_bcr-14-abl1_low_coverage.txt
+-rw-rw----  1 adame789  staff   4.4M Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_E255K.txt
+-rw-rw----  1 adame789  staff   4.6M Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_F359I.txt
+-rw-rw----  1 adame789  staff   4.6M Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_F359V.txt
+-rw-rw----  1 adame789  staff   4.8M Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_H396R.txt
+-rw-rw----  1 adame789  staff   5.0M Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_T315I.txt
+-rw-rw----  1 adame789  staff   7.1K Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_final.txt
+-rw-rw----  1 adame789  staff   8.6K Oct 25 13:36 cba_002_1_bcr-14-abl1_mutations_raw.txt
+-rw-rw----  1 adame789  staff   133K Oct 25 13:36 cba_002_1_bcr-14-abl1_snpcalls.txt
+-rw-rw----  1 adame789  staff   125K Oct 25 13:36 cba_002_1_bcr-14-abl1_snpcalls_refassign.txt
+-rw-rw----  1 adame789  staff    15K Oct 25 13:36 cba_002_1_candidate_isoforms.txt
+-rw-rw----  1 adame789  staff   549K Oct 25 13:36 cba_002_1_identical_reads.fasta
+-rw-r-----  1 adame789  staff    33M Oct 25 13:36 cba_002_1_reads_of_insert.fastq.gz
+-rw-rw----  1 adame789  staff    96M Oct 25 13:37 cba_002_1_reads_of_insert_filtered.fastq
 ```
-Unless any files with prefix 'QC_FAILED_' are found in the directory, most of the mutations were screened high coverage and it is possible to proceed to Step 6. If a 'QC_FAILED_' file exists a more thorough troubleshooting is required.
+Unless any files with prefix 'QC_FAILED_' are found in the directory, most of the mutations were screened high coverage and it is possible to proceed to Step 6. If a 'QC_FAILED_' file exists a more thorough troubleshooting is required, but the likely explanation is that insufficient coverage was obtained and the sample needs to be rerun.
 
-#### Step 6. Analyze results from minor variant calling plugin
-In SMRT portal, run the RS_Minor_Variant plugin to screen for any additional mutations not included in the BCR-ABL1 mutation list. Select 'bcr_13_abl1' as reference. It is a good idea to start this analysis at the same time as 'reads of insert' (step 2) to save some time. When analysis is ready, download the variant result file (either CSV or VCF) to a local computer and look at the results. If the file contains more variants of frequency at least 5% than what was reported in the final mutation text file, these mutations should be analyzed in more detail (ask Adam to help out with this). Otherwise continue to step 7.  
+#### Step 6. Upload result files into web based system
+Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz), the quality control file (QC.pdf) and the log file (analysis_log.txt). If a clonal distribution analysis was performed, two additional files will be created (clonal_distribution.txt and clonal_distribution.pdf). Both these files should also be uploaded in the system. Once all files have been selected, click the submit button and the results are be imported into the system!
 
-#### Step 7. Upload result files into web based system
-Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz) and the report file (.pdf). Then click the submit button. The results should be imported into the system!
-
-#### Step 8. Send a mail to inform that mutation results are ready! 
+#### Step 7. Send a mail to inform that mutation results are ready! 
 Inform everyone in the group that new results are ready. Send a mail using the template below:
 ```
 Subject: 
@@ -75,10 +85,9 @@ Subject:
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Known mutations of at least 0.5% frequency have been screened in the samples below. At least 500X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 500 are classed as unresolved. The minor variant calling analysis plugin has been run on all samples to detect any new previously unknown mutations with frequency of at least 5%.
+New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Known mutations of at least 0.5% frequency, and previously unknown mutations of at least 5% have been screened in the samples below. At least 100X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 100 are classed as unresolved.
 *** samples ***
 run_id_1 sample_id_1
 run_id_2 sample_id_2
 ...
 ```
-
