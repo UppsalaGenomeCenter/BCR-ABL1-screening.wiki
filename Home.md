@@ -21,7 +21,7 @@ $ cd ~/Desktop/clamp/pacdata/bcr-abl1
 $ mkdir runID_XXX_X
 ```
 
-When the 'RS.ReadsOfInsert' plugin is done, download the FASTQ file to the newly created directory. The FASTQ file should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
+When the 'RS_ReadsOfInsert.1' plugin is done, download the FASTQ file to the newly created directory. The FASTQ file should then be renamed using commands similar to the ones below (depending on the naming of the downloaded files).
 ``` 
 $ mv runID_XXX_X_reads_of_insert.fastq.txt runID_XXX_X_reads_of_insert.fastq 
 ```
