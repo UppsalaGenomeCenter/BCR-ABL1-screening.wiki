@@ -8,8 +8,6 @@ $ emacs bcr-abl1_sample_list_with_primers.txt &
 ```
 Add all necessary fields (runId, sampleId, primerId, site and date) for each of the new samples to be analyzed. The fields must be separated by tab '\t' characters. PrimerIds are either 'BCR-ABL1_Major' or 'BCR-ABL1_Minor' and the spelling needs to be correct. The site field is 'UU' for all clinical samples from Uppsala.
 
-Next, go to http://pele.farmbio.uu.se/cml/ and log in using your password. Click on 'Admin' link, then 'Register Samples'. Copy/paste all the newly added sample rows from 'bcr-abl1_sample_list_with_primers.txt' into the form and click on the box 'check'. If no problems occurred in the naming of samples click 'save' on the next page.
-
 #### Step 2. Run 'reads of insert' plugin in SMRT portal
 When the PacBio run is complete, log on to the SMRT portal using your personal user ID. Click on 'Create New' and select the SMRT cell containing the data for the patient to be analyzed. Select 'RS_ReadsOfInsert.1' under the 'Protocols', assign a job name for the analysis (for example 'runID_XXX_X_ccs_reads') and click on the 'Start' button. 
 
@@ -90,7 +88,7 @@ AGTACCTGGAGAAGAAAAAC[T/G]TCATCCACAGAGATCTTGCT   1133    T       G       151     
 If there is any row that has a 'NA' in the annotation field, then this corresponds to a potential novel mutation. If such a novel mutation is detected, a more detailed investigation is mutation position is needed before uploading the final results. Otherwise, proceed to Step 8.
 
 #### Step 8. Upload result files into web based system
-Go back to the web system (http://pele.farmbio.uu.se/cml/) and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz), the quality control file (QC.pdf) and the log file (analysis_log.txt). If a clonal distribution analysis was performed, two additional files will be created (clonal_distribution.txt and clonal_distribution.pdf). Both these files should also be uploaded in the system. Once all files have been selected, click the submit button and the results are be imported into the system!
+Go back to the web system and upload the results. Once logged in to the system, click the 'Admin' link and then 'Upload Files'. Select the mutation results text file (suffix final.txt), the raw reads file (fastq.gz), the quality control file (QC.pdf) and the log file (analysis_log.txt). If a clonal distribution analysis was performed, two additional files will be created (clonal_distribution.txt and clonal_distribution.pdf). Both these files should also be uploaded in the system. Once all files have been selected, click the submit button and the results are be imported into the system!
 
 #### Step 9. Send a mail to inform that mutation results are ready! 
 Inform everyone in the group that new results are ready. Send a mail using the template below:
@@ -100,7 +98,7 @@ Subject:
 ```
 ```
 Message: 
-New BCR-ABL1 mutation results are ready (http://pele.farmbio.uu.se/cml/). Known mutations of at least 0.5% frequency, and previously unknown mutations of at least 5% have been screened in the samples below. At least 100X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 100 are classed as unresolved.
+New BCR-ABL1 mutation results are ready. Known mutations of at least 0.5% frequency, and previously unknown mutations of at least 5% have been screened in the samples below. At least 100X coverage is required at a mutational position in order to class it as positive or negative. Mutation sites with coverage lower than 100 are classed as unresolved.
 *** samples ***
 run_id_1 sample_id_1
 run_id_2 sample_id_2
